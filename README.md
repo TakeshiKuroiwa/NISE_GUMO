@@ -119,6 +119,7 @@ npm run backend
 - [コントリビュートガイド](./CONTRIBUTING.md)
 - [行動規範](./CODE_OF_CONDUCT.md)
 - [AI開発向けAGENTS.mdテンプレート](./AGENTS.md)
+- [AI活用開発フロー](./docs/ai-development.md)
 - [セキュリティポリシー](./SECURITY.md)
 - [変更履歴](./CHANGELOG.md)
 
@@ -128,3 +129,4 @@ npm run backend
 
 Issue や Pull Request の作成前に [CONTRIBUTING.md](./CONTRIBUTING.md) を確認してください。
 AIを活用して実装、レビュー、ドキュメント整備を行う場合は [AGENTS.md](./AGENTS.md) のテンプレートを参考に、役割、完了条件、禁止事項、参照情報を明確にしてください。
+代表的な依頼例とチェックリストは [AI活用開発フロー](./docs/ai-development.md) にまとめています。
