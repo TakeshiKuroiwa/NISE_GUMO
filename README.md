@@ -116,6 +116,7 @@ npm run backend
 
 - [初期構想](./NISE_GUMO初期構想.md)
 - [未決事項 暫定案](./未決事項暫定案0509.md)
+- [WBS/CSV/Supabase 永続化方針](./docs/wbs-csv-supabase-plan.md)
 - [コントリビュートガイド](./CONTRIBUTING.md)
 - [行動規範](./CODE_OF_CONDUCT.md)
 - [AI開発向けAGENTS.mdテンプレート](./AGENTS.md)
